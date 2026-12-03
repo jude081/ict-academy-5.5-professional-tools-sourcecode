@@ -1,0 +1,15 @@
+{
+  "name": "ICT-Academy-5.5-Professional-Tools-Source",
+  "type": "android",
+  "sizeBytes": 35689262,
+  "fileCount": 1726,
+  "languages": ["Java", "JavaScript", "TypeScript", "Shell", "HTML", "CSS"],
+  "buildFiles": ["app/build.gradle", "app/src/main/assets/charting_library/package.json", "build.gradle", "build.sh", "settings.gradle"],
+  "buildSystem": "Android build.sh",
+  "buildReason": "تم العثور على build.sh مخصص للمشروع",
+  "preflightChecks": ["التحقق من نوع المشروع وملفات التعريف", "التحقق من AndroidManifest.xml وإعدادات Gradle", "تحديد نسخة Java وGradle وAndroid SDK المناسبة", "البناء ثم التحقق من سلامة APK", "استبعاد أسماء ملفات الاعتماد المعروفة قبل الرفع"],
+  "sourceFiles": 1685,
+  "testFiles": 0,
+  "intelligenceScore": 100,
+  "buildCommand": "bash build.sh"
+}
